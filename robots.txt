@@ -1,0 +1,6 @@
+# DEMO MODE: search engines blocked until Chez Fifi authorises publication.
+# To go live, replace the line below with:  Allow: /
+User-agent: *
+Disallow: /
+
+Sitemap: https://chezfifi.com/sitemap.xml
